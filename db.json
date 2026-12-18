@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Serum HA Cấp Ẩm B5",
+      "brand": "SkinGlow",
+      "category": "Serum",
+      "price": 285000,
+      "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800",
+      "description": "Cấp nước đa tầng, làm dịu da nhạy cảm và phục hồi hàng rào ẩm."
+    },
+    {
+      "id": 2,
+      "name": "Kem Chống Nắng Nâng Tông SPF50+",
+      "brand": "LumiCare",
+      "category": "Sunscreen",
+      "price": 320000,
+      "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800",
+      "description": "Kết cấu mỏng nhẹ, không vệt trắng, kiềm dầu nhẹ suốt ngày."
+    },
+    {
+      "id": 3,
+      "name": "Son Kem Lì Nhung Mịn",
+      "brand": "RosyLab",
+      "category": "Lipstick",
+      "price": 195000,
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=800",
+      "description": "Lên màu chuẩn, dưỡng ẩm môi, ít lem khi ăn uống."
+    },
+    {
+      "id": 4,
+      "name": "Sữa Rửa Mặt Dịu Nhẹ Chiết Xuất Trà Xanh",
+      "brand": "SkinGlow",
+      "category": "Cleanser",
+      "price": 179000,
+      "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=800",
+      "description": "Làm sạch sâu nhưng không làm khô da, giữ lại độ ẩm tự nhiên."
+    },
+    {
+      "id": 5,
+      "name": "Kem Dưỡng Ban Đêm Phục Hồi Da",
+      "brand": "LumiCare",
+      "category": "Moisturizer",
+      "price": 410000,
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800",
+      "description": "Nuôi dưỡng da suốt đêm, sáng dậy da mịn và đầy hơn."
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "productId": 1,
+      "author": "Minh Anh",
+      "text": "Thấm nhanh, sáng dậy da căng mướt.",
+      "createdAt": "2026-12-10"
+    }
+  ],
+  "orders": [],
+  "users": [
+    {
+      "id": 1,
+      "username": "demo",
+      "password": "123456",
+      "fullName": "Nguyễn Minh Anh",
+      "phone": "0901234567",
+      "address": "123 Lê Lợi, TP.HCM",
+      "createdAt": "2026-12-10"
+    }
+  ]
+}

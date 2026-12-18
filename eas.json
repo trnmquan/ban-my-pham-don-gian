@@ -1,0 +1,12 @@
+{
+  "build": {
+    "production": {},
+    "preview": {
+      "distribution": "internal"
+    },
+    "development": {}
+  },
+  "submit": {
+    "production": {}
+  }
+}

@@ -1,0 +1,28 @@
+// Products
+export const PRODUCTS_LOADING = 'PRODUCTS_LOADING';
+export const PRODUCTS_SUCCESS = 'PRODUCTS_SUCCESS';
+export const PRODUCTS_FAILED = 'PRODUCTS_FAILED';
+export const PRODUCTS_FROM_CACHE = 'PRODUCTS_FROM_CACHE';
+
+// Comments
+export const COMMENTS_LOADING = 'COMMENTS_LOADING';
+export const COMMENTS_SUCCESS = 'COMMENTS_SUCCESS';
+export const COMMENTS_FAILED = 'COMMENTS_FAILED';
+export const COMMENT_ADD_SUCCESS = 'COMMENT_ADD_SUCCESS';
+
+// Cart (sync)
+export const CART_ADD = 'CART_ADD';
+export const CART_INCREASE = 'CART_INCREASE';
+export const CART_DECREASE = 'CART_DECREASE';
+export const CART_REMOVE = 'CART_REMOVE';
+export const CART_CLEAR = 'CART_CLEAR';
+
+// Orders
+export const ORDERS_LOADING = 'ORDERS_LOADING';
+export const ORDERS_SUCCESS = 'ORDERS_SUCCESS';
+export const ORDERS_FAILED = 'ORDERS_FAILED';
+export const ORDER_ADD_SUCCESS = 'ORDER_ADD_SUCCESS';
+
+// Auth
+export const AUTH_SET_USER = 'AUTH_SET_USER';
+export const AUTH_LOGOUT = 'AUTH_LOGOUT';
