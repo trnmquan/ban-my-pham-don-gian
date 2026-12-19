@@ -1,6 +1,6 @@
 # Glamour Shop — Ứng dụng bán mỹ phẩm (Expo Go)
 
-React Native + Expo (JavaScript, Class Component, Redux + redux-persist, json-server mock API). Chạy được trên Expo Go iOS/Android và sẵn sàng EAS Build APK.
+React Native + Expo **SDK 58** (JavaScript, Class Component, Redux + redux-persist, json-server mock API). Chạy được trên Expo Go iOS/Android và sẵn sàng EAS Build APK.
 
 ## 1. Cài đặt & chạy
 
@@ -12,7 +12,7 @@ npm run server          # json-server --watch db.json --port 3001 --host 0.0.0.0
 npm start          # hoac `expo start` — nhan `a` de mo Android emulator
 ```
 
-Day la cach chay tren laptop: xem chi tiet trong `HUONG_DAN_CHAY_LAPTOP.md`. Mac dinh `baseUrl = http://localhost:3001/` (dung ngay tren laptop). Dien thoai that: xem IP LAN bang `ipconfig` va sua baseUrl.
+Xem hướng dẫn chi tiết (chạy trên máy bạn, clone sang máy khác với IP khác): `HUONG_DAN_CLONE_MAY_KHAC.md`. Mặc định `baseUrl` trong repo là IP LAN của máy tác giả (`http://192.168.1.123:3001/`) — **phải đổi thành IP LAN của máy bạn** khi chạy bằng điện thoại thật.
 
 Quét mã QR bằng Expo Go, hoặc nhấn `a` / `i` để mở emulator/simulator.
 
@@ -71,5 +71,5 @@ Cập nhật `app.json → expo.extra.eas.projectId` bằng projectId thật t�
 - `redux-thunk` được import đúng cú pháp v3: `import { thunk } from 'redux-thunk';`.
 - `PersistGate` import từ `redux-persist/es/integration/react`; cấu hình `{ key: 'root', storage: AsyncStorage, debug: true }`.
 - Ảnh sản phẩm dùng trực tiếp `source={{ uri: item.image }}` (không nối `baseUrl`).
-- Dùng `@rneui/themed` 5.0.0 và `@react-native-vector-icons/fontawesome` (bộ icon modular) — tương thích Expo SDK 54 / React 19; API `Card`, `Input`, `Button`, `Icon(type="font-awesome")` giữ nguyên.
+- Dùng `@rneui/themed` 5.0.0 và `@react-native-vector-icons/fontawesome` (bộ icon modular) — tương thích Expo SDK 58 / React 19.3; khởi tạo theme bằng `createTheme` + `<ThemeProvider theme={theme}>` (không còn `configure`).
 - Mọi `id`/`productId` đều ép `Number(...)`; listener `navigation.addListener('focus', ...)` và timer đều được hủy ở `componentWillUnmount`.
