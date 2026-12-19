@@ -32,7 +32,7 @@ class CustomDrawerContent extends Component {
           onPress: () => {
             this.props.logout();
             this.props.navigation.closeDrawer();
-            this.props.navigation.navigate('ShopStack', { screen: 'Products' });
+            this.props.navigation.jumpTo('ShopStack');
           },
         },
       ],

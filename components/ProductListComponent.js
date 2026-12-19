@@ -148,11 +148,7 @@ class ProductListComponent extends Component {
         {
           text: 'Xem giỏ hàng',
           onPress: () => {
-            const parent = this.props.navigation.getParent
-              ? this.props.navigation.getParent()
-              : null;
-            if (parent) parent.navigate('ShopStack', { screen: 'Cart' });
-            else this.props.navigation.navigate('Cart');
+            this.props.navigation.navigate('Cart');
           },
         },
       ]

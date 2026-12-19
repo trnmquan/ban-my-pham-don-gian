@@ -81,7 +81,7 @@ class RegisterComponent extends Component {
               const parent = this.props.navigation.getParent
                 ? this.props.navigation.getParent()
                 : null;
-              if (parent) parent.navigate('ShopStack', { screen: 'Products' });
+              if (parent) parent.jumpTo('ShopStack');
             },
           },
         ]

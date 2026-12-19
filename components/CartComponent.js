@@ -128,12 +128,7 @@ class CartComponent extends Component {
           { text: 'Để sau', style: 'cancel' },
           {
             text: 'Đăng nhập',
-            onPress: () => {
-              const parent = this.props.navigation.getParent
-                ? this.props.navigation.getParent()
-                : null;
-              if (parent) parent.navigate('AuthStack', { screen: 'Login' });
-            },
+            onPress: () => this.props.navigation.navigate('Login'),
           },
         ]
       );
@@ -204,8 +199,7 @@ class CartComponent extends Component {
 
   goOrderHistory = () => {
     this.setState({ successModalVisible: false, placedOrder: null });
-    const parent = this.props.navigation.getParent ? this.props.navigation.getParent() : null;
-    if (parent) parent.navigate('ShopStack', { screen: 'OrderHistory' });
+    this.props.navigation.navigate('OrderHistory');
   };
 
   renderHiddenItem = ({ item }) => (
@@ -284,12 +278,7 @@ class CartComponent extends Component {
             </Text>
             <Button
               title="Quay về mua sắm"
-              onPress={() => {
-                const parent = this.props.navigation.getParent
-                  ? this.props.navigation.getParent()
-                  : null;
-                if (parent) parent.navigate('ShopStack', { screen: 'Products' });
-              }}
+              onPress={() => this.props.navigation.popToTop()}
               buttonStyle={styles.addButton}
             />
           </Animatable.View>

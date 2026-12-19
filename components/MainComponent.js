@@ -46,9 +46,7 @@ function HeaderCartButton({ cartCount }) {
     <TouchableOpacity
       style={styles.cartButton}
       onPress={() => {
-        const parent = navigation.getParent ? navigation.getParent() : null;
-        if (parent) parent.navigate('ShopStack', { screen: 'Cart' });
-        else navigation.navigate('Cart');
+        navigation.navigate('Cart');
       }}
       activeOpacity={0.7}
       hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}

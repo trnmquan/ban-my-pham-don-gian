@@ -58,7 +58,7 @@ class OrderHistoryComponent extends Component {
               const parent = this.props.navigation.getParent
                 ? this.props.navigation.getParent()
                 : null;
-              if (parent) parent.navigate('AuthStack', { screen: 'Login' });
+              if (parent) parent.jumpTo('AuthStack');
             },
           },
         ]
