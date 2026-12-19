@@ -110,6 +110,61 @@
       "status": "Chờ xác nhận",
       "createdAt": "2026-12-19T18:26:00.405Z",
       "id": 2
+    },
+    {
+      "userId": 1,
+      "code": "DH2012262276",
+      "customerName": "Nguyễn Minh Anh",
+      "phone": "0901234567",
+      "address": "123 Lê Lợi, TP.HCM",
+      "note": "",
+      "items": [
+        {
+          "id": 1,
+          "name": "Serum HA Cấp Ẩm B5",
+          "price": 285000,
+          "quantity": 3,
+          "lineTotal": 855000
+        }
+      ],
+      "subtotal": 855000,
+      "shippingFee": 0,
+      "total": 855000,
+      "paymentMethod": "COD",
+      "status": "Chờ xác nhận",
+      "createdAt": "2026-12-19T18:31:48.430Z",
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "code": "DH2012269697",
+      "customerName": "Nguyễn Minh Anh",
+      "phone": "0901234567",
+      "address": "123 Lê Lợi, TP.HCM",
+      "note": "",
+      "items": [
+        {
+          "id": 4,
+          "name": "Sữa Rửa Mặt Dịu Nhẹ Chiết Xuất Trà Xanh",
+          "price": 179000,
+          "quantity": 1,
+          "lineTotal": 179000
+        },
+        {
+          "id": 5,
+          "name": "Kem Dưỡng Ban Đêm Phục Hồi Da",
+          "price": 410000,
+          "quantity": 1,
+          "lineTotal": 410000
+        }
+      ],
+      "subtotal": 589000,
+      "shippingFee": 0,
+      "total": 589000,
+      "paymentMethod": "COD",
+      "status": "Chờ xác nhận",
+      "createdAt": "2026-12-19T18:32:15.922Z",
+      "id": 4
     }
   ],
   "users": [

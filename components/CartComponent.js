@@ -45,7 +45,6 @@ class CartComponent extends Component {
     super(props);
     this.state = {
       orderModalVisible: false,
-      successModalVisible: false,
       placedOrder: null,
       fullName: '',
       phone: '',
@@ -186,8 +185,18 @@ class CartComponent extends Component {
         submitting: false,
         orderModalVisible: false,
         placedOrder: saved && saved.id ? saved : order,
-        successModalVisible: true,
       });
+      const code = saved && saved.code ? saved.code : String(saved && saved.id || '');
+      const amount = formatCurrency(Number(saved && saved.total ? saved.total : total));
+      Alert.alert(
+        'Đặt hàng thành công!',
+        `Mã đơn: ${code}\nThanh toán khi nhận hàng (COD)\nTổng tiền: ${amount}`,
+        [
+          { text: 'Để sau', style: 'cancel' },
+          { text: 'Xem lịch sử đơn', onPress: () => this.goOrderHistory() },
+        ],
+        { cancelable: false }
+      );
     } catch (e) {
       if (!this.mounted) return;
       this.setState({
@@ -198,7 +207,7 @@ class CartComponent extends Component {
   };
 
   goOrderHistory = () => {
-    this.setState({ successModalVisible: false, placedOrder: null });
+    this.setState({ placedOrder: null });
     this.props.navigation.navigate('OrderHistory');
   };
 
@@ -252,51 +261,11 @@ class CartComponent extends Component {
     );
   };
 
-  renderSuccessModal = () => {
-    const { successModalVisible, placedOrder } = this.state;
-    return (
-      <Modal
-        visible={successModalVisible}
-        animationType="fade"
-        transparent
-        onRequestClose={this.goOrderHistory}
-      >
-        <View style={styles.modalOverlay}>
-          <View style={styles.backdrop} />
-          <Animatable.View animation="zoomIn" duration={500} style={styles.successCard}>
-            <Icon name="check-circle" type="font-awesome" size={48} color="#C47A74" />
-            <Text style={styles.successTitle}>Đặt hàng thành công!</Text>
-            <Text style={styles.successText}>
-              Mã đơn hàng: {placedOrder ? placedOrder.code || String(placedOrder.id) : ''}
-            </Text>
-            <Text style={styles.successText}>Thanh toán khi nhận hàng (COD)</Text>
-            <Text style={styles.successText}>
-              Tổng tiền: {formatCurrency(placedOrder ? placedOrder.total : 0)}
-            </Text>
-            <Button
-              title="Xem lịch sử đơn hàng"
-              onPress={this.goOrderHistory}
-              buttonStyle={styles.addButton}
-              containerStyle={styles.successButton}
-            />
-            <TouchableOpacity
-              onPress={() => this.setState({ successModalVisible: false })}
-              style={styles.closeRow}
-            >
-              <Text style={styles.retryText}>Đóng</Text>
-            </TouchableOpacity>
-          </Animatable.View>
-        </View>
-      </Modal>
-    );
-  };
-
   render() {
     const cart = Array.isArray(this.props.cart) ? this.props.cart : [];
     const { subtotal, shippingFee, total, itemsCount } = this.getTotals();
     const {
       orderModalVisible,
-      successModalVisible,
       placedOrder,
       fullName,
       phone,
@@ -321,7 +290,6 @@ class CartComponent extends Component {
               buttonStyle={styles.addButton}
             />
           </Animatable.View>
-          {this.renderSuccessModal()}
         </SafeCart>
       );
     }
@@ -458,7 +426,6 @@ class CartComponent extends Component {
             </View>
           </KeyboardAvoidingView>
         </Modal>
-        {this.renderSuccessModal()}
       </SafeCart>
     );
   }
