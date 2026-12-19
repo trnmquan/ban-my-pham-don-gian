@@ -14,7 +14,7 @@ import {
 } from 'react-native';
 import { connect } from 'react-redux';
 import { Card, Input, Button, Icon } from '@rneui/themed';
-import Animatable from 'react-native-animatable';
+import * as Animatable from 'react-native-animatable';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import LoadingComponent from './LoadingComponent';

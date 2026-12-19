@@ -12,7 +12,7 @@ import {
 } from 'react-native';
 import { connect } from 'react-redux';
 import { Card, Button, Icon } from '@rneui/themed';
-import Animatable from 'react-native-animatable';
+import * as Animatable from 'react-native-animatable';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { fetchOrders } from '../redux/ActionCreators';

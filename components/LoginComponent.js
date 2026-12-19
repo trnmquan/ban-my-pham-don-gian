@@ -11,7 +11,7 @@ import {
 } from 'react-native';
 import { Card, Input, Button, Icon } from '@rneui/themed';
 import { connect } from 'react-redux';
-import Animatable from 'react-native-animatable';
+import * as Animatable from 'react-native-animatable';
 
 import { login } from '../redux/ActionCreators';
 

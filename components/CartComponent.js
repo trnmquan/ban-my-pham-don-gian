@@ -13,7 +13,7 @@ import {
 } from 'react-native';
 import { connect } from 'react-redux';
 import { Card, Input, Button, Icon } from '@rneui/themed';
-import Animatable from 'react-native-animatable';
+import * as Animatable from 'react-native-animatable';
 import { SwipeListView } from 'react-native-swipe-list-view';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
