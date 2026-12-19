@@ -11,4 +11,4 @@
  *   laptop, vi du http://192.168.1.12:3001/ (cung Wi-Fi, mo cong 3001).
  *   Xem huong dan trong HUONG_DAN_CHAY_LAPTOP.md.
  */
-export const baseUrl = 'http://localhost:3001/';
+export const baseUrl = 'http://192.168.1.123:3001/';
