@@ -189,6 +189,30 @@
       "status": "Chờ xác nhận",
       "createdAt": "2026-12-19T18:35:19.948Z",
       "id": 5
+    },
+    {
+      "userId": 1,
+      "code": "DH2012267136",
+      "customerName": "Nguyễn Minh Anh",
+      "phone": "0901234567",
+      "address": "123 Lê Lợi, TP.HCM",
+      "note": "",
+      "items": [
+        {
+          "id": 1,
+          "name": "Serum HA Cấp Ẩm B5",
+          "price": 285000,
+          "quantity": 2,
+          "lineTotal": 570000
+        }
+      ],
+      "subtotal": 570000,
+      "shippingFee": 0,
+      "total": 570000,
+      "paymentMethod": "COD",
+      "status": "Chờ xác nhận",
+      "createdAt": "2026-12-19T18:38:05.266Z",
+      "id": 6
     }
   ],
   "users": [
