@@ -109,9 +109,6 @@ class MainComponent extends Component {
           <Stack.Screen name="Cart" options={{ title: 'Giỏ hàng' }}>
             {(props) => <CartComponent {...props} />}
           </Stack.Screen>
-          <Stack.Screen name="OrderHistory" options={{ title: 'Lịch sử đơn hàng' }}>
-            {(props) => <OrderHistoryComponent {...props} />}
-          </Stack.Screen>
         </Stack.Navigator>
       )}
     </Drawer.Screen>
@@ -138,6 +135,7 @@ class MainComponent extends Component {
         <Drawer.Navigator
           drawerContent={(props) => <CustomDrawerContent {...props} />}
           screenOptions={{
+            headerShown: false,
             drawerActiveTintColor: '#C47A74',
             drawerInactiveTintColor: '#6B605C',
             drawerLabelStyle: { fontSize: 15 },
@@ -146,6 +144,12 @@ class MainComponent extends Component {
         >
           {this.renderShopStack()}
           {this.renderAuthStack()}
+          <Drawer.Screen
+            name="OrderHistory"
+            options={{ title: 'Lịch sử đơn hàng' }}
+          >
+            {(props) => <OrderHistoryComponent {...props} />}
+          </Drawer.Screen>
         </Drawer.Navigator>
       </SafeDrawerShell>
     );

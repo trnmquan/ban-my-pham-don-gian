@@ -55,10 +55,8 @@ class OrderHistoryComponent extends Component {
           {
             text: 'Đăng nhập',
             onPress: () => {
-              const parent = this.props.navigation.getParent
-                ? this.props.navigation.getParent()
-                : null;
-              if (parent) parent.jumpTo('AuthStack');
+              if (this.props.navigation.jumpTo) this.props.navigation.jumpTo('AuthStack');
+              else this.props.navigation.navigate('Login');
             },
           },
         ]

@@ -208,7 +208,9 @@ class CartComponent extends Component {
 
   goOrderHistory = () => {
     this.setState({ placedOrder: null });
-    this.props.navigation.navigate('OrderHistory');
+    const parent = this.props.navigation.getParent ? this.props.navigation.getParent() : null;
+    if (parent && parent.jumpTo) parent.jumpTo('OrderHistory');
+    else this.props.navigation.navigate('OrderHistory');
   };
 
   renderHiddenItem = ({ item }) => (
